@@ -1,0 +1,14 @@
+# DeepAI (deepai.org) 自有域名
+# deepai.org      → 主站 / 生成器 / 聊天（*.deepai.org 含 www.、api.、images.）
+# api.deepai.org  → 官方 API 端点（api-key 头，Pro 订阅）
+# images.deepai.org → 生成结果图片托管
+# deep.ai / deepai.com / deepai.host → 同一服务的备用根域（同一泛域名证书，标题均为 DeepAI）
+# deepai.pay.zeroclick.io → DeepAI 走的支付/广告通道（zeroclick 平台）
+# cdn.zeroclick.io → zeroclick 静态资源 CDN
+payload:
+  - DOMAIN-SUFFIX,deepai.org
+  - DOMAIN-SUFFIX,deep.ai
+  - DOMAIN-SUFFIX,deepai.com
+  - DOMAIN-SUFFIX,deepai.host
+  - DOMAIN-SUFFIX,deepai.pay.zeroclick.io
+  - DOMAIN-SUFFIX,cdn.zeroclick.io
