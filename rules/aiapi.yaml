@@ -1,9 +1,9 @@
 payload:
-  # 模型 API 域名兜底（一般已被 category-ai-!cn 覆盖，视需要取消注释）
+  # ---- 大厂官方 API（多数已被 category-ai-!cn 覆盖，保留作兜底）----
   - DOMAIN-SUFFIX,api.anthropic.com
   - DOMAIN-SUFFIX,api.openai.com
-  # - DOMAIN-SUFFIX,api.deepseek.com
   # - DOMAIN-SUFFIX,generativelanguage.googleapis.com
+  # ---- 第三方 / 中转 API（geosite 无收录，必须显式列出）----
   - DOMAIN-SUFFIX,g0i.ai
   - DOMAIN-SUFFIX,b.ai
   - DOMAIN-SUFFIX,workbuddy.ai
@@ -14,3 +14,7 @@ payload:
   - DOMAIN-SUFFIX,inference.dahl.global
   - DOMAIN-SUFFIX,exaone.ai
   - DOMAIN-SUFFIX,freepi.ai
+  # 智谱海外 API 网关（不在 category-ai-cn 也不在 category-ai-!cn）
+  - DOMAIN-SUFFIX,zhipu.ai
+  # OpenCode 模型目录（opencode.ai 已被 category-ai-!cn 覆盖，models.dev 无任何分类）
+  - DOMAIN-SUFFIX,models.dev
