@@ -1,0 +1,27 @@
+# 自建广告拦截补充规则
+# 只收精确域名，不含宽泛后缀，不影响 taobao.com 主站及其它子域
+# 说明：
+#   淘宝广告统计子域 —— ACL4SSR 清单里只有 adash-c.* / adashxgc.* 等近似项，够不上这两个，故单独补。
+#   广告 / 统计域名 —— ACL4SSR 两份清单均未收录。
+#   字节系广告接口 / 素材签名 / SDK / 数据上报 —— 两份清单均未收录。
+#   （pangolin-sdk-toutiao.com、pangolin-sdk-toutiao-b.com、pglstatp-toutiao.com 已由
+#     BanProgramAD.list 覆盖，未重复收录。）
+# REPO: https://github.com/jackieyiwu/openclashcfg
+# TOTAL: 11
+
+payload:
+  # 淘宝广告统计子域
+  - DOMAIN-SUFFIX,adashx.ut.taobao.com
+  - DOMAIN-SUFFIX,adash.m.taobao.com
+  # 广告 / 统计域名
+  - DOMAIN-SUFFIX,mmstat.com
+  - DOMAIN-SUFFIX,allawntech.com
+  # 字节系：广告请求 / 接口 / 素材签名
+  - DOMAIN-SUFFIX,ad.adnexus.com
+  - DOMAIN-SUFFIX,ads3-normal.zijieapi.com
+  - DOMAIN-SUFFIX,ads5-normal.zijieapi.com
+  - DOMAIN-SUFFIX,p6-ad-sign.byteimg.com
+  - DOMAIN-SUFFIX,p9-ad-sign.byteimg.com
+  # 字节系：广告 SDK / 数据上报
+  - DOMAIN-SUFFIX,zlink.ugsdk.cn
+  - DOMAIN-SUFFIX,toutiaocloud.com
