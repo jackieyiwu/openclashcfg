@@ -1,13 +1,14 @@
 # 自建广告拦截补充规则
 # 只收精确域名，不含宽泛后缀，不影响 taobao.com 主站及其它子域
 # 说明：
-#   淘宝广告统计子域 —— ACL4SSR 清单里只有 adash-c.* / adashxgc.* 等近似项，够不上这两个，故单独补。
+#   淘宝广告统计子域 —— ACL4SSR 清单里只有 adash-c.* / adashxgc.* 等近似项，够不上，故单独补。
 #   广告 / 统计域名 —— ACL4SSR 两份清单均未收录。
 #   字节系广告接口 / 素材签名 / SDK / 数据上报 —— 两份清单均未收录。
+#   标注 DOMAIN 的为精确匹配（不牵连子域），标注 DOMAIN-SUFFIX 的覆盖其全部子域。
 #   （pangolin-sdk-toutiao.com、pangolin-sdk-toutiao-b.com、pglstatp-toutiao.com 已由
 #     BanProgramAD.list 覆盖，未重复收录。）
 # REPO: https://github.com/jackieyiwu/openclashcfg
-# TOTAL: 11
+# TOTAL: 24
 
 payload:
   # 淘宝广告统计子域
@@ -25,3 +26,21 @@ payload:
   # 字节系：广告 SDK / 数据上报
   - DOMAIN-SUFFIX,zlink.ugsdk.cn
   - DOMAIN-SUFFIX,toutiaocloud.com
+  # 电商广告接口 / 素材 / 跳转
+  - DOMAIN-SUFFIX,ecombdapi.com
+  - DOMAIN-SUFFIX,ecombdimg.com
+  - DOMAIN-SUFFIX,comfylink.com
+  # 字节系低延迟广告接口 / 素材签名（精确，不牵连子域）
+  - DOMAIN,ads5-normal-lq.zijieapi.com
+  - DOMAIN,ads3-normal-lq.zijieapi.com
+  - DOMAIN,p3-ad-sign.byteimg.com
+  # OPPO 广告推送 / 链接跳转 / 日志上报（精确）
+  - DOMAIN,push-ads-cn.heytapmobi.com
+  - DOMAIN,dig.bdurl.net
+  - DOMAIN,applog.snssdk.com
+  # 番茄小说低延迟日志
+  - DOMAIN-SUFFIX,applog-lq.fqnovel.com
+  - DOMAIN-SUFFIX,misc-lq.fqnovel.com
+  # 腾讯系监控 / 链路追踪（精确）
+  - DOMAIN,rmonitor.qq.com
+  - DOMAIN,h.trace.qq.com
