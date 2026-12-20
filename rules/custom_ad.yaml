@@ -10,8 +10,8 @@
 #   标注 DOMAIN 的为精确匹配（不牵连子域），标注 DOMAIN-SUFFIX 的覆盖其全部子域。
 #   （pangolin-sdk-toutiao.com、pangolin-sdk-toutiao-b.com、pglstatp-toutiao.com 已由
 #     BanProgramAD.list 覆盖，未重复收录。）
-# REPO: https://github.com/jackieyiwu/openclashcfg
-# TOTAL: 77
+# 此为补充规则，其它广告拦截参考Acl等社区项目
+# TOTAL: 88
 
 payload:
   # 淘宝广告统计子域
@@ -105,3 +105,41 @@ payload:
   - DOMAIN-SUFFIX,wuchuyun.com
   - DOMAIN-SUFFIX,xinqiucc.com
   - DOMAIN-SUFFIX,ydycdn.com
+  # 红果免费漫剧（com.kylin.read 7.4.9.32）广告链路——纯广告，副作用小
+  # 注: ad.zijieapi.com 是字节广告请求总入口（/api/ad/splash/、preload_ad、aggregate 等），原先三份规则都没覆盖
+  - DOMAIN-SUFFIX,ad.zijieapi.com
+  - DOMAIN-SUFFIX,ads.zijieapi.com
+  - DOMAIN-SUFFIX,ad.oceanengine.com
+  - DOMAIN-SUFFIX,clue.oceanengine.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao2.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao3.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao4.com
+  - DOMAIN,api-access.pangolin-sdk-toutiao5.com
+  - DOMAIN-SUFFIX,zhanzhang.toutiao.com
+  - DOMAIN-SUFFIX,link.wtturl.cn
+  - DOMAIN-SUFFIX,t.wtturl.cn
+  # 以下两档未启用，要加就取消注释（A档纯广告已上，B档可能影响番茄/红果页面模板，C档影响所有字节App日志上报）
+  # B 档 · 广告素材/模板
+  # - DOMAIN-SUFFIX,gecko.zijieapi.com
+  # - DOMAIN-SUFFIX,lf-sourcecdn-tos.bytegecko.com
+  # - DOMAIN-SUFFIX,lf-normal-gr-sourcecdn.bytegecko.com
+  # - DOMAIN-SUFFIX,lf-webcast-sourcecdn-tos.bytegecko.com
+  # - DOMAIN-SUFFIX,lf-webcast-gr-sourcecdn.bytegecko.com
+  # - DOMAIN-SUFFIX,lf-dy-sourcecdn-tos.bytegecko.com
+  # - DOMAIN-SUFFIX,lf-ecom-gr-sourcecdn.bytegecko.com
+  # - DOMAIN-SUFFIX,lf0-geckocdn.bytedance.net
+  # - DOMAIN-SUFFIX,p1-luckycatopen.byteimg.com
+  # - DOMAIN-SUFFIX,p3-piu.byteimg.com
+  # - DOMAIN-SUFFIX,p9-piu.byteimg.com
+  # C 档 · 广告监测/上报
+  # - DOMAIN-SUFFIX,mon.zijieapi.com
+  # - DOMAIN-SUFFIX,mon.snssdk.com
+  # - DOMAIN-SUFFIX,mon.toutiao.com
+  # - DOMAIN-SUFFIX,mon.toutiaocloud.net
+  # - DOMAIN-SUFFIX,monsetting.toutiao.com
+  # - DOMAIN-SUFFIX,rtlog.zijieapi.com
+  # - DOMAIN-SUFFIX,rtapplog.snssdk.com
+  # - DOMAIN-SUFFIX,applog.zijieapi.com
+  # - DOMAIN-SUFFIX,log.zijieapi.com
+  # - DOMAIN-SUFFIX,ma.zijieapi.com
+  # 不拦（配置中心/风控，列出来备查）: polaris.zijieapi.com rc.zijieapi.com vcs.zijieapi.com thanos.zijieapi.com timon.zijieapi.com
