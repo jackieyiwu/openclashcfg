@@ -1,6 +1,6 @@
 # 自建广告拦截补充规则（classical 格式，与 BanAD.list 同款）
 # 来源：rules/custom_ad.yaml 的 payload，改这里时两边同步
-# 只收精确域名/窄后缀，不含宽泛后缀，不影响主站；TOTAL: 91
+# 只收精确域名/窄后缀，不含宽泛后缀，不影响主站；TOTAL: 89
 
 DOMAIN-SUFFIX,adashx.ut.taobao.com
 DOMAIN-SUFFIX,adash.m.taobao.com
@@ -40,7 +40,6 @@ DOMAIN-SUFFIX,tnc0-aliec2.zijieapi.com
 DOMAIN-SUFFIX,tnc0-alisc1.zijieapi.com
 DOMAIN-SUFFIX,tnc3-aliec2.zijieapi.com
 DOMAIN-SUFFIX,tnc3-alisc1.zijieapi.com
-DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
 DOMAIN-SUFFIX,l2-toutiao-quic-ipv6-ml.gslb.ksyuncdn.com
 DOMAIN-SUFFIX,api-access.pangolin-sdk-toutiao1.com
 DOMAIN-SUFFIX,webcast5-open-hl.douyin.com.c.dsa.cdnbuild.net
@@ -87,7 +86,6 @@ DOMAIN,api-access.pangolin-sdk-toutiao2.com
 DOMAIN,api-access.pangolin-sdk-toutiao3.com
 DOMAIN,api-access.pangolin-sdk-toutiao4.com
 DOMAIN,api-access.pangolin-sdk-toutiao5.com
-DOMAIN-SUFFIX,zhanzhang.toutiao.com
 DOMAIN-SUFFIX,link.wtturl.cn
 DOMAIN-SUFFIX,t.wtturl.cn
 DOMAIN-SUFFIX,hm-ad.qznovelvod.com
