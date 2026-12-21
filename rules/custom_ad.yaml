@@ -11,7 +11,7 @@
 #   （pangolin-sdk-toutiao.com、pangolin-sdk-toutiao-b.com、pglstatp-toutiao.com 已由
 #     BanProgramAD.list 覆盖，未重复收录。）
 # 此为补充规则，其它广告拦截参考Acl等社区项目
-# TOTAL: 88
+# TOTAL: 89
 
 payload:
   # 淘宝广告统计子域
@@ -118,6 +118,12 @@ payload:
   - DOMAIN-SUFFIX,zhanzhang.toutiao.com
   - DOMAIN-SUFFIX,link.wtturl.cn
   - DOMAIN-SUFFIX,t.wtturl.cn
+  # 横屏漫剧中插广告视频素材 CDN（PCAPdroid 实测：一次播广告下载 24.8MB）
+  # 正片走 v*-hm-video.qznovelvod.com，与广告 -hm-ad 分开，可安全拦
+  - DOMAIN-SUFFIX,hm-ad.qznovelvod.com
+  # 可选：广告落地页/RTA，要用就取消注释
+  # - DOMAIN-SUFFIX,mktm.jd.com
+  # - DOMAIN-SUFFIX,rta2.wesure100.com
   # 以下两档未启用，要加就取消注释（A档纯广告已上，B档可能影响番茄/红果页面模板，C档影响所有字节App日志上报）
   # B 档 · 广告素材/模板
   # - DOMAIN-SUFFIX,gecko.zijieapi.com
