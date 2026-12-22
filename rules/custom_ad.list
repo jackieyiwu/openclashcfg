@@ -1,6 +1,6 @@
 # 自建广告拦截补充规则（classical 格式，与 BanAD.list 同款）
 # 来源：rules/custom_ad.yaml 的 payload，改这里时两边同步
-# 只收精确域名/窄后缀，不含宽泛后缀，不影响主站；TOTAL: 100
+# 只收精确域名/窄后缀，不含宽泛后缀，不影响主站；TOTAL: 107
 
 DOMAIN-SUFFIX,adashx.ut.taobao.com
 DOMAIN-SUFFIX,adash.m.taobao.com
@@ -102,3 +102,10 @@ DOMAIN-SUFFIX,qtaeixd.com
 DOMAIN-SUFFIX,fluxio.cn
 DOMAIN-SUFFIX,ydycdn.cn
 DOMAIN-SUFFIX,common-release.bytetos.com
+DOMAIN-SUFFIX,v5-daily-cm-reading-ad.qznovelvod.com
+DOMAIN-SUFFIX,v5-ex-reading-ad.qznovelvod.com
+DOMAIN-SUFFIX,x.kzgrbpzgr.com
+DOMAIN-SUFFIX,log3-applog.fqnovel.com
+DOMAIN-SUFFIX,log5-applog.fqnovel.com
+DOMAIN-SUFFIX,mon11-misc.fqnovel.com
+DOMAIN-SUFFIX,mon.snssdk.com
