@@ -1,6 +1,6 @@
 # 自建广告拦截补充规则（mihomo domain 行为规则集，与 custom_ad.list 同源）
 # '+.example.com' = DOMAIN-SUFFIX（含子域）；'example.com' = DOMAIN（精确）
-# TOTAL: 120
+# TOTAL: 139
 
 payload:
   - '+.adashx.ut.taobao.com'
@@ -123,3 +123,22 @@ payload:
   - '+.is.snssdk.com'
   - '+.mcs.zijieapi.com'
   - '+.sf3-ttcdn-tos.pstatp.com'
+  - '+.primis.tech'
+  - '+.prebid.media.net'
+  - '+.navvy.media.net'
+  - '+.rubiconproject.com'
+  - '+.smartadserver.com'
+  - '+.adsrvr.org'
+  - '+.optidigital.com'
+  - '+.yellowblue.io'
+  - '+.abtest3-misc.zijieapi.com'
+  - '+.gecko5.zijieapi.com'
+  - '+.life-service-open.zijieapi.com'
+  - '+.thanos.zijieapi.com'
+  - '+.polaris.zijieapi.com'
+  - '+.api5-normal-sinfonlinec.fqnovel.com'
+  - '+.api5-normal-sinfonlineb.fqnovel.com'
+  - '+.frontier100-toutiao.fqnovel.com'
+  - '+.frontier-aweme.snssdk.com'
+  - '+.p3-novel.byteimg.com'
+  - '+.p6-novel-sign.byteimg.com'
