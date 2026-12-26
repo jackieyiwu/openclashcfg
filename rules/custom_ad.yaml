@@ -1,6 +1,6 @@
 # 自建广告拦截补充规则（mihomo domain 行为规则集，与 custom_ad.list 同源）
 # '+.example.com' = DOMAIN-SUFFIX（含子域）；'example.com' = DOMAIN（精确）
-# TOTAL: 115
+# TOTAL: 117
 
 payload:
   - '+.adashx.ut.taobao.com'
@@ -118,3 +118,5 @@ payload:
   - '+.pitaya.bytedance.com'
   - '+.tr.byteurl.cn'
   - '+.saveu.zijieapi.com'
+  - '+.douyinvod.com'
+  - '+.bytegecko.com'
