@@ -18,3 +18,5 @@ payload:
   - DOMAIN-SUFFIX,zhipu.ai
   # OpenCode 模型目录（opencode.ai 已被 category-ai-!cn 覆盖，models.dev 无任何分类）
   - DOMAIN-SUFFIX,models.dev
+  # freecode（api.freecode.sh 接口 + auth.freecode.sh 登录，整条父域覆盖）
+  - DOMAIN-SUFFIX,freecode.sh
